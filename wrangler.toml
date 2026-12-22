@@ -15,7 +15,7 @@ database_id = "e9b8d84d-d8c8-475b-8566-b8ab5b198a05"
 
 # Récap hebdomadaire : chaque lundi à 7h UTC (8h à Paris l'hiver, 9h l'été)
 [triggers]
-crons = ["0 7 * * 1"]
+crons = ["0 7 * * MON"]
 
 [vars]
 PUBLIC_URL = "https://hq.steffyparty.org"
