@@ -1,0 +1,25 @@
+name = "steffy-party-hq"
+main = "worker/index.js"
+compatibility_date = "2026-11-01"
+
+[assets]
+directory = "./public"
+binding = "ASSETS"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "steffy-hq"
+database_id = "e9b8d84d-d8c8-475b-8566-b8ab5b198a05"
+
+# Récap hebdomadaire : chaque lundi à 7h UTC (8h à Paris l'hiver, 9h l'été)
+[triggers]
+crons = ["0 7 * * 1"]
+
+[vars]
+PUBLIC_URL = "https://hq.steffyparty.org"
+TIMEZONE = "Europe/Paris"
+# À compléter dans Cloudflare (Paramètres → Variables) : ALLOWED_DOMAIN, ADMIN_EMAILS, GOOGLE_CLIENT_ID
+# Secrets (type « Secret ») : GOOGLE_CLIENT_SECRET, SESSION_SECRET
+
+[observability]
+enabled = true

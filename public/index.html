@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Steffy Party HQ</title>
+<meta name="claude:search" content="Espace de travail collaboratif d'une agence événementielle et créative : tableau de bord, calendrier, événements avec espaces dédiés, tâches en liste et kanban, messagerie d'équipe et base de contacts prestataires, clients et presse. Interface sobre en tons papier, gris chaud et charbon, inspirée de Notion, Linear et Airtable.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&family=Archivo:wght@400;500;600;700&family=Permanent+Marker&display=swap">
+<link rel="stylesheet" href="styles.css">
+<link rel="manifest" href="/manifest.webmanifest">
+<link rel="icon" href="/icon-192.png">
+<link rel="apple-touch-icon" href="/icon-512.png">
+<meta name="theme-color" content="#e1251b">
+<meta name="apple-mobile-web-app-capable" content="yes">
+</head>
+<body>
+<div class="app">
+  <header class="side" id="side"><a class="logo" href="#home"><img src="logo.svg" alt="Steffy's Party"><em>HQ</em></a></header>
+  <div class="main">
+    <div id="banner"></div>
+    <main class="view" id="view"><div class="loading"><div><div class="spin"></div>Ouverture de l'espace de travail…</div></div></main>
+    <div class="status-line" id="status"></div>
+  </div>
+</div>
+<nav class="tabbar" id="tabbar" aria-label="Navigation"></nav>
+<div id="drawer"></div>
+<div class="toasts" id="toasts" aria-live="polite"></div>
+<script src="js/shim.js"></script>
+<script src="js/core.js"></script>
+<script src="js/google.js"></script>
+<script src="js/calendar.js"></script>
+<script src="js/tasks.js"></script>
+<script src="js/chat.js"></script>
+<script src="js/events.js"></script>
+<script src="js/contacts.js"></script>
+<script src="js/home.js"></script>
+<script src="js/app.js"></script>
+<script>boot();if("serviceWorker" in navigator)navigator.serviceWorker.register("/sw.js").catch(()=>{});</script>
+</body>
+</html>
