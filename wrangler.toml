@@ -22,8 +22,7 @@ PUBLIC_URL = "https://hq.steffyparty.org"
 TIMEZONE = "Europe/Paris"
 ALLOWED_DOMAIN = "steffyparty.com"
 ADMIN_EMAILS = "lilas@steffyparty.com, sthepany@steffyparty.com"
-GOOGLE_CLIENT_ID = "109004346892-594ontkibedst0j2hbqtsc9svt01brnt.apps.googleusercontent.com"
-# Secrets (type « Secret », uniquement dans Cloudflare) : GOOGLE_CLIENT_SECRET, SESSION_SECRET
+# Dans Cloudflare uniquement : GOOGLE_CLIENT_ID (texte), GOOGLE_CLIENT_SECRET et SESSION_SECRET (secrets)
 
 [observability]
 enabled = true
