@@ -65,7 +65,7 @@ async function currentUser(req, env) {
 }
 
 /* ---------- Google OAuth ---------- */
-function origin(req, env) { return env.PUBLIC_URL ? env.PUBLIC_URL.replace(/\/$/, '') : new URL(req.url).origin; }
+function origin(req) { return new URL(req.url).origin; } // l'adresse réellement utilisée (workers.dev ou domaine perso)
 async function authLogin(req, env, forceConsent) {
   const state = crypto.randomUUID();
   const u = new URL('https://accounts.google.com/o/oauth2/v2/auth');
