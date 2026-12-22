@@ -1,6 +1,8 @@
 name = "steffy-party-hq"
 main = "worker/index.js"
 compatibility_date = "2026-11-01"
+# Garde les variables saisies dans le tableau de bord Cloudflare à chaque mise en ligne
+keep_vars = true
 
 [assets]
 directory = "./public"
